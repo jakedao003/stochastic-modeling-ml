@@ -1,0 +1,106 @@
+{
+  "version": "2.0.0",
+  "presentation": {
+    "reveal": "always",
+    "panel": "shared",
+    "clear": true
+  },
+  "problemMatcher": [],
+  "tasks": [
+    {
+      "label": "Gold: Offline replay",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "replay"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: Current contract",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "live"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: Monitor",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "watch"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: ML comparison",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "ml"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: Rebuild backtest",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "backtest"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: Dashboard",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "dashboard"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "label": "Gold: All tests",
+      "args": [
+        "-B",
+        "${workspaceFolder}/run.py",
+        "test"
+      ],
+      "type": "process",
+      "windows": {
+        "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+      },
+      "command": "${workspaceFolder}/.venv/bin/python"
+    }
+  ]
+}
