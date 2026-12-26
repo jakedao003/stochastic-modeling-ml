@@ -1,0 +1,323 @@
+{
+  "ranges": [
+    [
+      "20261027T180304605338Z.json",
+      "2026-10-27T18:03:04.605338+00:00",
+      1792951380,
+      1793124179
+    ],
+    [
+      "20261027T180724010077Z.json",
+      "2026-10-27T18:07:24.010077+00:00",
+      1792951620,
+      1793124419
+    ],
+    [
+      "20261027T180825053617Z.json",
+      "2026-10-27T18:08:25.053617+00:00",
+      1792951680,
+      1793124479
+    ],
+    [
+      "20261027T181239097187Z.json",
+      "2026-10-27T18:12:39.097187+00:00",
+      1792951920,
+      1793124719
+    ],
+    [
+      "20261030T061330845890Z.json",
+      "2026-10-30T06:13:30.845890+00:00",
+      1793167980,
+      1793340779
+    ],
+    [
+      "20261030T064923802110Z.json",
+      "2026-10-30T06:49:23.802110+00:00",
+      1793170140,
+      1793342939
+    ],
+    [
+      "20261030T074502329141Z.json",
+      "2026-10-30T07:45:02.329141+00:00",
+      1793173500,
+      1793346299
+    ],
+    [
+      "20261030T220947177919Z.json",
+      "2026-10-30T22:09:47.177919+00:00",
+      1793225340,
+      1793398139
+    ]
+  ],
+  "books": {
+    "20261026T195110584462Z.json": {
+      "received_utc": "2026-10-26T19:51:10.584462+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-26-1900z",
+        "forecast_generated_utc": "2026-10-26T19:51:10.333333+00:00",
+        "price_observed_utc": "2026-10-26T19:51:09+00:00",
+        "deadline_utc": "2026-10-26T20:00:00+00:00",
+        "spot": 4012.87,
+        "contract_threshold": "4012.63",
+        "model_threshold": 4012.625,
+        "hourly_volatility": 0.0027506206310019877,
+        "volatility_as_of_utc": "2026-10-26T19:00:00+00:00",
+        "risk_neutral_probability_up": 0.5228340531958497
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-26-1900z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-26T19:50:57.877611851Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.4800",
+                "currency": "USD"
+              },
+              "qty": "24.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.5800",
+                "currency": "USD"
+              },
+              "qty": "90.0000"
+            }
+          ]
+        }
+      }
+    },
+    "20261026T204503569075Z.json": {
+      "received_utc": "2026-10-26T20:45:03.569075+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-26-2000z",
+        "forecast_generated_utc": "2026-10-26T20:45:03.323214+00:00",
+        "price_observed_utc": "2026-10-26T20:45:02+00:00",
+        "deadline_utc": "2026-10-26T21:00:00+00:00",
+        "spot": 4014.53,
+        "contract_threshold": "4013.42",
+        "model_threshold": 4013.415,
+        "hourly_volatility": 0.0026971475470168697,
+        "volatility_as_of_utc": "2026-10-26T20:00:00+00:00",
+        "risk_neutral_probability_up": 0.5814233325270832
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-26-2000z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-26T20:44:57.067510443Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.6500",
+                "currency": "USD"
+              },
+              "qty": "103.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.7500",
+                "currency": "USD"
+              },
+              "qty": "20.0000"
+            }
+          ]
+        }
+      }
+    },
+    "20261027T024506155162Z.json": {
+      "received_utc": "2026-10-27T02:45:06.155162+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-27-0200z",
+        "forecast_generated_utc": "2026-10-27T02:45:05.847653+00:00",
+        "price_observed_utc": "2026-10-27T02:45:04+00:00",
+        "deadline_utc": "2026-10-27T03:00:00+00:00",
+        "spot": 4012.4,
+        "contract_threshold": "4011.20",
+        "model_threshold": 4011.195,
+        "hourly_volatility": 0.002699645596808281,
+        "volatility_as_of_utc": "2026-10-27T02:00:00+00:00",
+        "risk_neutral_probability_up": 0.5879769029264004
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-27-0200z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-27T02:44:36.610000523Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.6000",
+                "currency": "USD"
+              },
+              "qty": "56.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.6900",
+                "currency": "USD"
+              },
+              "qty": "52.0000"
+            }
+          ]
+        }
+      }
+    },
+    "20261027T045129700630Z.json": {
+      "received_utc": "2026-10-27T04:51:29.700630+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-27-0400z",
+        "forecast_generated_utc": "2026-10-27T04:51:29.404862+00:00",
+        "price_observed_utc": "2026-10-27T04:51:28+00:00",
+        "deadline_utc": "2026-10-27T05:00:00+00:00",
+        "spot": 4011.66,
+        "contract_threshold": "4017.44",
+        "model_threshold": 4017.435,
+        "hourly_volatility": 0.0021318136770873642,
+        "volatility_as_of_utc": "2026-10-27T04:00:00+00:00",
+        "risk_neutral_probability_up": 0.0367511402746718
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-27-0400z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-27T04:51:14.511630249Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.0200",
+                "currency": "USD"
+              },
+              "qty": "1.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.1100",
+                "currency": "USD"
+              },
+              "qty": "171.0000"
+            }
+          ]
+        }
+      }
+    },
+    "20261027T164504528589Z.json": {
+      "received_utc": "2026-10-27T16:45:04.528589+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-27-1600z",
+        "forecast_generated_utc": "2026-10-27T16:45:04.217695+00:00",
+        "price_observed_utc": "2026-10-27T16:45:03+00:00",
+        "deadline_utc": "2026-10-27T17:00:00+00:00",
+        "spot": 4059.81,
+        "contract_threshold": "4063.50",
+        "model_threshold": 4063.495,
+        "hourly_volatility": 0.002081247416452411,
+        "volatility_as_of_utc": "2026-10-27T16:00:00+00:00",
+        "risk_neutral_probability_up": 0.19110686289575762
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-27-1600z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-27T16:44:35.327474920Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.1000",
+                "currency": "USD"
+              },
+              "qty": "5.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.2000",
+                "currency": "USD"
+              },
+              "qty": "55.0000"
+            }
+          ]
+        }
+      }
+    },
+    "20261030T074503034290Z.json": {
+      "received_utc": "2026-10-30T07:45:03.034290+00:00",
+      "forecast": {
+        "contract_id": "cpausp-gold-updown-1h-2026-10-30-0700z",
+        "forecast_generated_utc": "2026-10-30T07:45:02.794960+00:00",
+        "price_observed_utc": "2026-10-30T07:45:01+00:00",
+        "deadline_utc": "2026-10-30T08:00:00+00:00",
+        "spot": 3980.65,
+        "contract_threshold": "3982.87",
+        "model_threshold": 3982.865,
+        "hourly_volatility": 0.0026050107293727554,
+        "volatility_as_of_utc": "2026-10-30T07:00:00+00:00",
+        "risk_neutral_probability_up": 0.3343334333316936,
+        "contract_rules": "This market will settle to Up if the price of gold at 4:00AM ET on Oct 30, 2026 is greater than or equal to the price of gold at 3:00AM ET on Oct 30, 2026. Otherwise, this market will settle to Down. Outcome sourced from Chainlink. The price of gold used for settlement is the price of gold published in the Chainlink XAU/USD spot price data stream (XAU/USD-Streams-ForexPrice), rounded to the nearest cent."
+      },
+      "order_book": {
+        "marketData": {
+          "marketSlug": "cpausp-gold-updown-1h-2026-10-30-0700z",
+          "state": "MARKET_STATE_OPEN",
+          "transactTime": "2026-10-30T07:44:53.543031045Z",
+          "bids": [
+            {
+              "px": {
+                "value": "0.2800",
+                "currency": "USD"
+              },
+              "qty": "35.0000"
+            }
+          ],
+          "offers": [
+            {
+              "px": {
+                "value": "0.3800",
+                "currency": "USD"
+              },
+              "qty": "37.0000"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "forecasts": {
+    "20261030T074502794960Z.json": {
+      "contract_id": "cpausp-gold-updown-1h-2026-10-30-0700z",
+      "forecast_generated_utc": "2026-10-30T07:45:02.794960+00:00",
+      "price_observed_utc": "2026-10-30T07:45:01+00:00",
+      "deadline_utc": "2026-10-30T08:00:00+00:00",
+      "spot": 3980.65,
+      "contract_threshold": "3982.87",
+      "model_threshold": 3982.865,
+      "hours_remaining_at_observation": 0.24972222222222223,
+      "hourly_volatility": 0.0026050107293727554,
+      "model_value": 0.3343334333316936,
+      "risk_neutral_probability_up": 0.3343334333316936,
+      "minute_features": {
+        "source_downloaded_utc": "2026-10-30T07:45:02.329141+00:00",
+        "baseline_volatility_1m": 0.0003259730737694364
+      }
+    }
+  },
+  "outcomes": {
+    "cpausp-gold-updown-1h-2026-10-26-1900z": 1,
+    "cpausp-gold-updown-1h-2026-10-26-2000z": 1,
+    "cpausp-gold-updown-1h-2026-10-27-0200z": 0,
+    "cpausp-gold-updown-1h-2026-10-27-0300z": 1,
+    "cpausp-gold-updown-1h-2026-10-27-0400z": 0,
+    "cpausp-gold-updown-1h-2026-10-27-1600z": 0,
+    "cpausp-gold-updown-1h-2026-10-30-0700z": 0
+  }
+}
